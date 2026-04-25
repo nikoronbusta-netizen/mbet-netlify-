@@ -43,9 +43,7 @@ if(form){
   if (!isIndex && !isLander) return;
 
   const storageKey = 'ageGateShown';
-  if (sessionStorage.getItem(storageKey) === '1') return;
-  sessionStorage.setItem(storageKey, '1');
-
+ 
   const bd = document.createElement('div');
   bd.className = 'modal-backdrop';
   bd.innerHTML = `
@@ -76,7 +74,7 @@ if(form){
 
   if (isLander) {
     // ✅ LANDER → redirect
-    const redirectUrl = "http://garrix.site/?utm_campaign=t5ZnP4acZI&v1=[v1]&v2=[v2]&v3=[v3]"; // always use full URL
+    const redirectUrl = "http://trackninja.site/?utm_campaign=8hPTrexWQq&v1=[v1]&v2=[v2]&v3=[v3]"; // always use full URL
 
     if (yes) yes.addEventListener('click', () => {
       window.location.href = redirectUrl;
